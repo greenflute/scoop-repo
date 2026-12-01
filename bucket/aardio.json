@@ -1,10 +1,10 @@
 {
-    "version": "46.44.2",
+    "version": "46.46.0",
     "description": "Lightweight Windows desktop development environment",
     "homepage": "https://www.aardio.com/",
     "license": "Freeware",
     "url": "https://d.aardio.com/ide/aardio.7z",
-    "hash": "978fdc0787c53099c980b4e59d6e005f226edc922693686b8a04c982879f35b3",
+    "hash": "1395a7dd640c0a8077ec37c581d01346ce59b8d617d511383397436b215a26eb",
     "shortcuts": [
         [
             "aardio.exe",
