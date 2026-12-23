@@ -1,12 +1,12 @@
 {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "description": "Desktop app for building AI workflows and managing local MCP servers",
     "homepage": "https://www.tokcos.com/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://tokcos-1328134559.cos.ap-guangzhou.myqcloud.com/tokcos-gui/release/1.8.2/Tokcos%20Work-1.8.2-x64.exe#/dl.7z",
-            "hash": "d6de9444df69c5c5346e949ac895cfa814a5c65da50af91d8bfba5f7a0bf73a6"
+            "url": "https://tokcos-1328134559.cos.ap-guangzhou.myqcloud.com/tokcos-gui/release/1.8.3/Tokcos%20Work-1.8.3-x64.exe#/dl.7z",
+            "hash": "15245055d0c67bc1463903323c711a2a111d17c40d2aad5adc3fa10f43912ea4"
         }
     },
     "shortcuts": [
